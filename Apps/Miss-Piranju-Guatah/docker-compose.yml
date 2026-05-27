@@ -1,0 +1,25 @@
+name: misspiranju-guatah
+services:
+  app:
+    image: nathan16nsb/misspiranju-guatah:latest-arm64
+    restart: unless-stopped
+    ports:
+      - target: 12000
+        published: 12000
+        protocol: tcp
+x-casaos:
+  architectures:
+    - arm64
+  main: app
+  description:
+    en_us: Discord BOT MissPiranju.
+  tagline:
+    en_us: Discord BOT MissPiranju.
+  developer: Nathan
+  author: Nathan
+  icon: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNUNezXEEHVlvnMc4d9C86welB3B7wcEcVY_tOnH7kiPb5rADD1TtTm2voXmseChXJ8niBYWlfHdQsj74LB1O5PfdpELQyzsA4DtdCyYz76KdgcqXt8U9I7TFgk6RrOJvQ1YfJlAFWxqxsyKGJ7Ldoi5ebF0x6w7MrD20yzX_uf6wioSuoonvoYP6uzsZ2/w945-h600-p-k-no-nu/logo.png
+  thumbnail: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3KR5cLdQgm4L_AGIDke9k995JyoijErXd27YolMDSBRp_WdidvJuU4qHnaCWVmnG43cJ3IgwvD8BvynFY2ip_Trzn-KRVIAGo6vlV3UXu5u1DzJuu7MiKanfgv-1ciWsIoC8TevAxErJqzuepuil3Ezp9pdG7wA8p7LfxF715l9KJiNZtPk7nM5CpUccl/w945-h600-p-k-no-nu/20260520_202254.jpg
+  title:
+    en_us: MissPiranju Guatah
+  category: MissPiranju
+  port_map: '12000'
