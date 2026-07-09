@@ -2,11 +2,17 @@ name: misspiranju-guatah
 services:
   app:
     image: nathan16nsb/misspiranju-guatah:latest-arm64
+    env_file:
+      - .env
+    container_name: misspiranju-guatah
     restart: unless-stopped
     ports:
-      - target: 12000
-        published: 12000
-        protocol: tcp
+      - "12000:12000"
+      - "8502:8502"
+    volumes:
+      - type: bind
+        source: /opt/appdata/misspiranju-guatah/data
+        target: /app/data
 x-casaos:
   architectures:
     - arm64
